@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "montserrat";
+  src: url("../assets/fonts/Montserrat-Regular.ttf");
+}
+@font-face {
+  font-family: "montserrat-bold";
+  src: url("../assets/fonts/Montserrat-Bold.ttf");
+}
+.find-task-input {
+  max-width: 59.375rem;
+  display: flex;
+  height: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+.find-task-input__input {
+  height: 100%;
+  padding: 0.625rem;
+  color: #154BFF;
+  font-family: "montserrat", serif;
+  font-size: 1.5rem;
+  border-radius: 0.625rem 0 0 0.625rem;
+  border: 1px solid #919191;
+  border-right: none;
+  background: transparent;
+}
+.find-task-input__button {
+  height: 100%;
+  padding: 0.625rem;
+  color: #154BFF;
+  font-family: "montserrat", serif;
+  font-size: 1.5rem;
+  border-radius: 0 0.625rem 0.625rem 0;
+  border: 1px solid #919191;
+  border-left: none;
+  background: transparent;
+}
+
+/*# sourceMappingURL=FindTaskInput.css.map */
