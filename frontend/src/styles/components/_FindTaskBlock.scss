@@ -1,0 +1,8 @@
+@use '../mixins.scss' as *;
+@use '../variables.scss' as *;
+.under-header-block{
+  @include flex-between;
+  padding: 1.25rem;
+  background-color: $white-bg;
+  @include section-style;
+}

@@ -1,0 +1,40 @@
+@use './variables.scss' as *;
+@use './fonts.scss';
+@mixin flex-center{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@mixin flex-between{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@mixin header-activity-elements{
+  padding: 0.625rem;
+  color: $accent-color;
+  font-family: 'montserrat', serif;
+  font-size: 1.5rem;
+}
+@mixin section-style{
+  border-radius: 0.9375rem;
+  -webkit-box-shadow: 1px 0px 8px 0px rgba(34, 60, 80, 0.2);
+  -moz-box-shadow: 1px 0px 8px 0px rgba(34, 60, 80, 0.2);
+  box-shadow: 1px 0px 8px 0px rgba(34, 60, 80, 0.2);
+  box-sizing: border-box;
+  max-height: 7.6875rem;
+}
+@mixin task{
+  @include flex-center;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 1.25rem 0 1.25rem;
+}
+@mixin header-text{
+  font-family: 'montserrat-bold', serif;
+  color: $accent-color;
+  font-size: 2rem;
+}
+@mixin page-activity{
+  text-decoration-line: underline solid $accent-color;
+}

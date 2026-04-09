@@ -1,0 +1,9 @@
+@use '../mixins.scss' as *;
+header{
+  max-width: 102.25rem;
+  margin: 5rem 0 1.875rem 0;
+}
+.header-text{
+  @include header-text;
+  width: 100%;
+}
